@@ -1,5 +1,5 @@
 Welcome to the slurp wiki!
 
-[MVP list](youtube.com)
+[MVP list](Feature List)
 
 [Schema](Schema)
