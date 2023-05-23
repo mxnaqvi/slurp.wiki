@@ -1,5 +1,0 @@
-## Feature List
-
-### Hosting 
-
-*
