@@ -1,11 +1,13 @@
 Welcome to the slurp wiki!
 
-[MVP list](FeatureList)
+[Live Link](livelink)
 
-[Schema](Schema)
+* [MVP list](FeatureList)
 
-[Sample State](SampleState)
+* [Schema](Schema)
 
-[Frontend](Frontend)
+* [Sample State](SampleState)
 
-[Backend](Backend)
+* [Frontend](Frontend)
+
+* [Backend](Backend)
