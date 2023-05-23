@@ -1,5 +1,5 @@
 Welcome to the slurp wiki!
 
-[MVP list](Feature List)
+[MVP list](FeatureList)
 
 [Schema](Schema)
