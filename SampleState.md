@@ -73,5 +73,5 @@
     login: ["Incorrect username/password combination"],
     commentForm: ["Comment body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 38 }
 }
