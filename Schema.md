@@ -11,6 +11,12 @@
 | `created_at`      | `datetime`    | `not null`                  |
 | `updated_at`      | `datetime`    | `not null`                  |
 
+*index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+* has_many reviews
+* has_many reviews_businesses through reviews source:business
+
 ## `businesses`
 | **column name** | **data type** | **details**            |
 |-----------------|---------------|------------------------|
@@ -24,3 +30,22 @@
 | `category`      | `string`      | `not null`             |
 | `created_at`    | `string`      | `not null`             |
 | `updated_at`    | `string`      | `not null`             |
+
+* has_many reviews
+* has_many reviewers through reviews source: user
+
+| Column Name | Data Type | Details                                |
+|-------------|-----------|----------------------------------------|
+| id          | bigint    | not null, primary key                  |
+| body        | text      | not null                               |
+| rating      | integer   | not null                               |
+| business_id | integer   | not null, indexed, foreign key         |
+| user_id     | integer   | not null, indexed, foreign key         |
+| created_at  | datetime  | not null                               |
+| updated_at  | datetime  | not null                               |
+
+* belongs_to user
+* belongs_to business
+* business_id references business
+* user_id references user
+* index on [business_id, user_id], unique: true
