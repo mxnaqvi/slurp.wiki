@@ -23,7 +23,7 @@ Slurp is a yelp clone that will allow users to find all nearby coffee shops in t
 * Allows them to see the location of said business
 
 ## 6. Users Page (2 days)
-* Display all reviews a user has left
+* Display all reviews a user has left and allow redirect to the businesses that are realted to those reviews
 * Add styling
 
 ## 7. Production README (2 days)
