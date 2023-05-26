@@ -14,7 +14,7 @@ Slurp is a yelp clone that will allow users to find all nearby coffee shops in t
 * Add appropriate styling
 
 ## 4. Comments/Reviews CRUD (2 days)
-* Allow users to rate a restaurant and leave a review
+* Allow users to rate a restaurant and leave a review with photos
 * Allow them to alter that review
 * Allow them to then be able to delete their review
 
