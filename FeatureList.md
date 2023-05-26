@@ -1,4 +1,5 @@
 # Feature List
+Slurp is a yelp clone that will allow users to find all nearby coffee shops in the are. It will allow users to leave review, with a rating and a comment. Users will then also be able to delete or update reviews.
 
 ## 1. Hosting (1/2 day)
 
