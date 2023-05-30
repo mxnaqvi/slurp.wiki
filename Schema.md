@@ -36,6 +36,7 @@
 * has_many reviews
 * has_many reviewers through reviews source: user
 
+## `reviews`
 | **column name** | **data type** | **details**              |
 |-------------|-----------|----------------------------------------|
 | `id`          | bigint    | not null, primary key                  |
